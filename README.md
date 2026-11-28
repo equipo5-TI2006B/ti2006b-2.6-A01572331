@@ -1,66 +1,39 @@
-# TI2006B - Jessica Salazar
-# Student
-# 06/11/26
+# Reto FEMSA: detección de registros que incumplen la devengación contable
 
-Template for a reproducible business-intelligence, analytics, data-engineering, or machine-learning capstone project.
+**Autora:** Jessica Lizeth Salazar Muñoz (A01572331) · Equipo 5, Grupo 303 · Soporte analítico para la toma de decisiones (TI2006B)
+**Socio formador:** Coca-Cola FEMSA, Auditoría Interna (Vertical Financiera)
 
-The repository should make a decision easy to review:
+## Qué resuelve
 
-**business question → data → analysis → dashboard/model → decision → operation**
+Auditoría Interna necesita saber qué registros contables incumplen la devengación (reconocer gastos e ingresos en el periodo en que ocurren). Este repositorio contiene la evidencia individual de las etapas 1 a 4 del reto: exploración de datos, perfilamiento, reglas de negocio, métricas, modelo dimensional y pruebas de calidad.
 
-This template is designed for Visual Studio Code and Anaconda. Power BI and Tableau artifacts may remain in their native applications, but the repository must contain their metric definitions, screenshots or exports, refresh instructions, and limitations.
+## Evidencia de la materia
 
-## Recommended workflow
+| Subcompetencia | Dónde está |
+| --- | --- |
+| STI0202 · Exploración e interpretación de datos | [`reports/reto-femsa-etapas-1a4.md`](reports/reto-femsa-etapas-1a4.md) y [`notebooks/04-reto-femsa-etapas-1a4.ipynb`](notebooks/04-reto-femsa-etapas-1a4.ipynb) |
+| STI0203 · Uso estratégico de datos | [`reports/Reporte_Ejecutivo_Reto_FEMSA_Jessica_Salazar.pptx`](reports/Reporte_Ejecutivo_Reto_FEMSA_Jessica_Salazar.pptx) y [`dashboards/powerbi/README.md`](dashboards/powerbi/README.md) |
+| Video de 8 a 12 minutos | [PENDIENTE: link de YouTube] |
 
-1. Create an Anaconda environment from [`environment.yml`](environment.yml).
-2. Open the repository folder in VS Code and install the recommended extensions.
-3. Write the problem and success measures in [`docs/project-charter.md`](docs/project-charter.md).
-4. Record important technical choices as ADRs in [`docs/adr/`](docs/adr/).
-5. Keep exploratory work in [`notebooks/`](notebooks/); move reusable logic to [`src/`](src/).
-6. Store only licensed, synthetic, anonymized, or small reproducible data samples in [`data/`](data/).
-7. Publish the decision in [`reports/`](reports/) and document the dashboard in [`dashboards/`](dashboards/).
-8. Run tests and notebook checks before opening a pull request.
+## Resultados principales
 
-## Repository map
+- 4,449 documentos por revisar de 85K documentos (5.24%).
+- Monto por revisar: 76.87M MXN. El 79.79% de ese monto viene de capturas manuales.
+- 54 documentos de Activos vs Provisiones, todos capturados a mano, son la prioridad más alta.
 
-```text
-.
-├── .github/workflows/       # CI checks; deployment is intentionally gated
-├── .vscode/                 # shared editor and extension recommendations
-├── assignments/             # capstone milestones and evidence
-├── dashboards/              # BI metric catalog, exports, screenshots, refresh docs
-│   ├── powerbi/             # PBIX/PBIT guidance and exported evidence
-│   └── tableau/             # TWB/TWBX guidance and exported evidence
-├── data/                    # raw, processed, external, and data documentation
-├── docs/                    # charter, architecture, ADRs, governance, runbook
-├── notebooks/               # analysis notebooks, ordered by execution flow
-├── reports/                 # executive brief, technical report, figures
-├── src/                     # tested reusable Python modules
-├── tests/                   # unit and data-quality tests
-├── environment.yml          # Anaconda environment definition
-└── README.md
-```
+## Datos
 
-## Rules for a trustworthy capstone
+- Registros de partidas de enero a septiembre de 2026, de cuatro sociedades: 1505 y 1506 (México), 2105 (Colombia) y 3105 (Guatemala).
+- 200,000 partidas en 84,893 documentos.
+- Datos sintéticos con formato SAP. No se incluye ningún archivo de registros en este repositorio.
 
-- Never commit passwords, API keys, personal data, private company data, or unlicensed extracts.
-- Every dataset must identify its source, license, retrieval date, transformations, and known limitations.
-- Every KPI must have one definition, owner, grain, time zone, freshness target, and calculation.
-- A dashboard is evidence for a decision, not the decision itself.
-- A notebook should be runnable from the repository root and explain what its results do and do not support.
-- Do not hide failed experiments; summarize them in the report or a decision log.
+## Cómo revisar el análisis
 
-## Local setup
+1. Crear el entorno desde [`environment.yml`](environment.yml) (`conda env create -f environment.yml`).
+2. Abrir [`notebooks/04-reto-femsa-etapas-1a4.ipynb`](notebooks/04-reto-femsa-etapas-1a4.ipynb) desde la raíz del repositorio.
 
-```bash
-conda env create -f environment.yml
-conda activate ti2006b-capstone
-code .
-jupyter lab
-```
+## Limitaciones
 
-In VS Code, open a notebook and select the `ti2006b-capstone` kernel from the top-right kernel picker. The dashboard applications are installed and managed separately according to team or institution policy.
-
-## Suggested capstone milestones
-
-See [`assignments/README.md`](assignments/README.md) for the evidence expected at each stage. A project is complete when another student can understand the decision, reproduce the analysis, inspect the dashboard assumptions, and identify what should be monitored after delivery.
+- Los datos son sintéticos; las cifras no representan a una empresa real.
+- No hay balanzas de comprobación, así que no se puede cuadrar contra saldos.
+- Las reglas R6 y R7 (FAR e inversiones en proceso) están inactivas porque no hay esos datos.
