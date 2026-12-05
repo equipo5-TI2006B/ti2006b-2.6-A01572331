@@ -13,7 +13,7 @@ Auditoría Interna necesita saber qué registros contables incumplen la devengac
 | --- | --- |
 | STI0202 · Exploración e interpretación de datos | [`reports/reto-femsa-etapas-1a4.md`](reports/reto-femsa-etapas-1a4.md) y [`notebooks/04-reto-femsa-etapas-1a4.ipynb`](notebooks/04-reto-femsa-etapas-1a4.ipynb) |
 | STI0203 · Uso estratégico de datos | [`reports/Reporte_Ejecutivo_Reto_FEMSA_Jessica_Salazar.pptx`](reports/Reporte_Ejecutivo_Reto_FEMSA_Jessica_Salazar.pptx) y [`dashboards/powerbi/README.md`](dashboards/powerbi/README.md) |
-| Video de 8 a 12 minutos | [PENDIENTE: link de YouTube] |
+| Video de 8 a 12 minutos | https://youtu.be/MF3n8jxuJAQ?si=SrAe_tczzm2XYt5y |
 
 ## Resultados principales
 
