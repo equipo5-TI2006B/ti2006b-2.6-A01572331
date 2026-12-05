@@ -17,7 +17,7 @@ Auditoría Interna necesita saber qué registros contables incumplen la devengac
 
 ## Resultados principales
 
-- 4,449 documentos por revisar de 85K documentos (5.24%).
+- 856 asientos piden atención con prioridad alta, de 84,893 documentos revisados.
 - Monto por revisar: 76.87M MXN. El 79.79% de ese monto viene de capturas manuales.
 - 54 documentos de Activos vs Provisiones, todos capturados a mano, son la prioridad más alta.
 
